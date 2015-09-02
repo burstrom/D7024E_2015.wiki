@@ -2,7 +2,7 @@
 
 - [X] Create a development environment
 - [X] Github and workflow
-- [ ] Use cases
+- [ ] ~~Use cases~~
 - [ ] Requirements
 - [ ] Task 1
 - [ ] Task 2
