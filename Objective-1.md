@@ -2,10 +2,10 @@
 
 - [X] Create a development environment
 - [X] Github and workflow
-- [0] Use cases
-- [0] Requirements
-- [0] Task 1
-- [0] Task 2
+- [ ] Use cases
+- [ ] Requirements
+- [ ] Task 1
+- [ ] Task 2
 
 #### Requirements:
 [Tasks for Objective 1](https://github.com/burstrom/D7024E_2015/issues?q=is%3Aissue+milestone%3A%22Objective+1%22)
