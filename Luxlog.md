@@ -1,6 +1,11 @@
 ### NEXT
 > NEXT
 
+### 2015-09-03: Finished Objective 1 (well almost)
+> Added the finger lookup functionality, had a bug (heh.. how unusual)
+> Now you even can modify the amount of bits and run the tests, however TestDHT2 doesn't work (But it doesn't say we need this working)
+
+
 ### 2015-09-02: Added kanbanboard and got some functionality
 > Added the "Hueboard" so we get a kanban-board for the agile approach.
 > Got the program working, printRing and addtoring methods now work.  
