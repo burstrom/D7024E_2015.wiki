@@ -1,11 +1,7 @@
 #### What to do:
+- [ ] Send function
+- [ ] Listen function
 
-- [] Send function
-- [] Listen function
-- [ ] ~~Use cases~~
-- [X] Requirements
-- [X] Task 1
-- [X] Task 2
 
 #### Requirements:
 [Tasks for Objective 2](https://github.com/burstrom/D7024E_2015/issues?q=is%3Aissue+milestone%3A%22Objective+1%22)
