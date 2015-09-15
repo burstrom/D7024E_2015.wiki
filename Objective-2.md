@@ -1,10 +1,13 @@
 #### What to do:
 - [ ] Send function
 - [ ] Listen function
+- [ ] Node lookup
+- [ ] Node ring functionality
+- [ ] Node servers
 
 
 #### Requirements:
-[Tasks for Objective 2](https://github.com/burstrom/D7024E_2015/issues?q=is%3Aissue+milestone%3A%22Objective+1%22)
+[Tasks for Objective 2](https://github.com/burstrom/D7024E_2015/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Objective+2%22)
 
 #### Tools used:
 * Git (and this github)
