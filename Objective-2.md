@@ -1,7 +1,7 @@
 #### What to do:
 
-- [X] Send function
-- [X] Listen function
+- [] Send function
+- [] Listen function
 - [ ] ~~Use cases~~
 - [X] Requirements
 - [X] Task 1
