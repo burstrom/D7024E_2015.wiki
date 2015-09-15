@@ -1,4 +1,5 @@
 #### What to do:
+- [x] Testcase
 - [ ] Send function
 - [ ] Listen function
 - [ ] Node lookup
