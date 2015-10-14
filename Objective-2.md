@@ -1,10 +1,10 @@
 #### What to do:
+- [ ] Node lookup (using fingertable lookup)
 - [x] Testcase
-- [ ] Send function
-- [ ] Listen function
-- [ ] Node lookup
-- [ ] Node ring functionality
-- [ ] Node servers
+- [X] Send function
+- [X] Listen function
+- [X] Node ring functionality
+- [X] Node servers
 
 
 #### Requirements:
