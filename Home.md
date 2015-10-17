@@ -4,7 +4,7 @@ System architecture and such.
 
 ####Objectives:
 - [X] [Objective 1](https://github.com/burstrom/D7024E_2015/wiki/Objective-1)
-- [ ] ~~[Objective 2](https://github.com/burstrom/D7024E_2015/wiki/Objective-2)~~
+- [X] [Objective 2](https://github.com/burstrom/D7024E_2015/wiki/Objective-2)
 - [ ] ~~[Objective 3](https://github.com/burstrom/D7024E_2015/wiki/Objective-3)~~
 - [ ] ~~[Objective 4](https://github.com/burstrom/D7024E_2015/wiki/Objective-4)~~
 - [ ] ~~[Objective 5](https://github.com/burstrom/D7024E_2015/wiki/Objective-5)~~
